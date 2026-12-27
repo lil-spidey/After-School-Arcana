@@ -58,9 +58,22 @@
 
 ## 安装与运行
 
-1. 准备单独提供的 `p3r-photo-v1.4.0-rc.2-macos-arm64.zip` 内测包。此展示目录只包含介绍和图片。
-2. 解压，将完整的 `p3r-photo` 文件夹放入 `~/.agents/skills/`。升级前先移走旧目录，避免文件混用。
-3. 在支持参考图编辑的宿主中调用 `$p3r-photo`。需要原生 arm64 Node.js、Python 3.9+ 和系统中文字体。图像生成由宿主提供，区域参考检索和 UI 合成可离线运行。
+本候选版适用于 **Apple 芯片 Mac**。请准备原生 arm64 Node.js、Python 3.9+、系统中文字体和支持参考图编辑的图像生成工具。开发环境为 Node.js 24 和 Python 3.14。安装包内含画布依赖，图像模型由宿主提供。
+
+1. 打开 [Releases](https://github.com/lil-spidey/After-School-Arcana/releases)，在 RC2 的 Assets 中下载名称以 `macos-arm64.zip` 结尾的安装包。GitHub 自动生成的 Source code 仅包含展示页。
+2. 解压后，将含有 `SKILL.md` 的整个 `p3r-photo` 文件夹放到 `~/.agents/skills/`。升级前将旧文件夹移出技能目录并备份。最终路径应为 `~/.agents/skills/p3r-photo/SKILL.md`。
+3. 在终端运行以下命令，检查架构、绘图库和日历功能。
+
+```sh
+cd ~/.agents/skills/p3r-photo
+node -p 'process.arch'
+node -e "require('@napi-rs/canvas').createCanvas(1,1)"
+python3 scripts/calendar_ui.py 2026-12-23 傍晚
+```
+
+第一条 Node 命令应输出 `arm64`，第二条应无报错，日历应显示星期三。若显示 `x64`，请切换到原生 arm64 Node.js。
+
+4. 重新打开宿主会话，附上照片，输入「使用 $p3r-photo 做日常探索，不加界面」。如需卸载，将该目录移出技能目录即可。
 
 输出为静态 PNG。以上样片来自不同开发阶段，保留了各自的界面版本。
 
