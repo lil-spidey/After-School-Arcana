@@ -1,4 +1,4 @@
-![After School Arcana 封面](cover.jpg)
+![After School Arcana 封面](https://cdn.jsdelivr.net/gh/lil-spidey/After-School-Arcana@138485ad97c3b2ee42e8a86a777b2182aea28f1e/cover.jpg)
 
 # After School Arcana · 放学后的阿尔卡那
 
@@ -12,7 +12,7 @@
 
 ### 006　沙发三人组
 
-[![三个人靠在沙发上，一人托腮，一人嘟嘴，一人举起衣袖](previews/006.jpg)](006.png)
+[![三个人靠在沙发上，一人托腮，一人嘟嘴，一人举起衣袖](https://cdn.jsdelivr.net/gh/lil-spidey/After-School-Arcana@138485ad97c3b2ee42e8a86a777b2182aea28f1e/previews/006.jpg)](006.png)
 
 [查看高清原图 · 006](006.png)
 
@@ -20,7 +20,7 @@
 
 ### 003　餐厅午后
 
-[![窗边的女生与午后旁白](previews/003.jpg)](003.png)
+[![窗边的女生与午后旁白](https://cdn.jsdelivr.net/gh/lil-spidey/After-School-Arcana@138485ad97c3b2ee42e8a86a777b2182aea28f1e/previews/003.jpg)](003.png)
 
 [查看高清原图 · 003](003.png)
 
@@ -30,7 +30,7 @@
 
 ### 029　汉堡自拍
 
-[![俯拍举起汉堡的女生，左下为对话立绘](previews/029.jpg)](029.png)
+[![俯拍举起汉堡的女生，左下为对话立绘](https://cdn.jsdelivr.net/gh/lil-spidey/After-School-Arcana@138485ad97c3b2ee42e8a86a777b2182aea28f1e/previews/029.jpg)](029.png)
 
 [查看高清原图 · 029](029.png)
 
@@ -40,7 +40,7 @@
 
 ### 023　生日愿望
 
-[![两位女生的生日对话和三个回答选项](previews/023.jpg)](023.png)
+[![两位女生的生日对话和三个回答选项](https://cdn.jsdelivr.net/gh/lil-spidey/After-School-Arcana@138485ad97c3b2ee42e8a86a777b2182aea28f1e/previews/023.jpg)](023.png)
 
 [查看高清原图 · 023](023.png)
 
@@ -48,7 +48,7 @@
 
 ### 033　一起包饺子
 
-[![厨房里三人一起包饺子，前景是捧饺子的女生与穿围裙的男生](previews/033.jpg)](033.png)
+[![厨房里三人一起包饺子，前景是捧饺子的女生与穿围裙的男生](https://cdn.jsdelivr.net/gh/lil-spidey/After-School-Arcana@138485ad97c3b2ee42e8a86a777b2182aea28f1e/previews/033.jpg)](033.png)
 
 [查看高清原图 · 033](033.png)
 
@@ -72,7 +72,7 @@
 
 本候选版适用于 **Apple 芯片 Mac**。请准备原生 arm64 Node.js、Python 3.9+、系统中文字体和支持参考图编辑的图像生成工具。开发环境为 Node.js 24 和 Python 3.14。安装包内含画布依赖，图像模型由宿主提供。
 
-1. [下载 RC2 Lite 安装包](p3r-photo-v1.4.0-rc.2-lite-macos-arm64.zip?raw=true)（SHA-256 为 `f52a2bcaccecf73f97536727e979f012b2a468a32057b9037fa5db756181d325`）。GitHub 自动生成的 Source code 仅包含展示页。
+1. [下载 RC2 Lite 安装包](p3r-photo-v1.4.0-rc.2-lite-macos-arm64.zip?raw=true)（SHA-256 为 `f52a2bcaccecf73f97536727e979f012b2a468a32057b9037fa5db756181d325`）。请直接解压上述安装包。
 2. 解压后，将含有 `SKILL.md` 的整个 `p3r-photo` 文件夹放到 `~/.agents/skills/`。升级前将旧文件夹移出技能目录并备份。最终路径应为 `~/.agents/skills/p3r-photo/SKILL.md`。
 3. 在终端运行以下命令，检查架构、绘图库和日历功能。
 
