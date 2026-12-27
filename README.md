@@ -58,9 +58,11 @@
 
 ## 安装与运行
 
+**RC2 Lite 精简版**不含游戏截图裁片、内置人物样片及截图字形，使用系统字体。可自行提供参考图。示例图来自开发版，效果和字形可能不同。
+
 本候选版适用于 **Apple 芯片 Mac**。请准备原生 arm64 Node.js、Python 3.9+、系统中文字体和支持参考图编辑的图像生成工具。开发环境为 Node.js 24 和 Python 3.14。安装包内含画布依赖，图像模型由宿主提供。
 
-1. 打开 [Releases](https://github.com/lil-spidey/After-School-Arcana/releases)，在 RC2 的 Assets 中下载名称以 `macos-arm64.zip` 结尾的安装包。GitHub 自动生成的 Source code 仅包含展示页。
+1. 打开 [Releases](https://github.com/lil-spidey/After-School-Arcana/releases)，在 RC2 的 Assets 中下载`p3r-photo-v1.4.0-rc.2-lite-macos-arm64.zip`（SHA-256 为 `f52a2bcaccecf73f97536727e979f012b2a468a32057b9037fa5db756181d325`）。GitHub 自动生成的 Source code 仅包含展示页。
 2. 解压后，将含有 `SKILL.md` 的整个 `p3r-photo` 文件夹放到 `~/.agents/skills/`。升级前将旧文件夹移出技能目录并备份。最终路径应为 `~/.agents/skills/p3r-photo/SKILL.md`。
 3. 在终端运行以下命令，检查架构、绘图库和日历功能。
 
